@@ -808,4 +808,21 @@ img {
   .footer-grid {
     grid-template-columns: 1fr;
   }
+  
+  .nav__link{
+    display: none;
+  }
+
+  .hero-inner{
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .hero-media{
+    width: 100%;
+  }
+
+  .playbook-grid{
+    display: flex;
+    flex-direction: column;
+  }
 }
