@@ -19,6 +19,21 @@
   box-sizing: border-box;
 }
 
+/* inter-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/inter-v21-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/inter-v21-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
 html {
   scroll-behavior: smooth;
 }
@@ -432,7 +447,7 @@ img {
 
 .playbook-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 28px;
 }
 
@@ -846,7 +861,7 @@ img {
   }
   /* NAVBAR LINKS */
   .nav-links {
-    position: fixed;
+     position: fixed ; 
     left: -100%;
     top: 70px;
     gap: 0;
@@ -855,6 +870,7 @@ img {
     width: 100%;
     text-align: center;
     transition: 0.3s;
+    opacity: 80%;
   }
   .nav__link {
     margin: 16px 0;
