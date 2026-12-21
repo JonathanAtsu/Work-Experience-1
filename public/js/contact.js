@@ -1,7 +1,6 @@
 const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
-const hamBurger = document.querySelector(" .hamburger")
-const navMenu = document.querySelector(" .nav-links")
+
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
 
