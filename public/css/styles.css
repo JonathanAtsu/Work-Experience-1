@@ -666,7 +666,10 @@ img {
   min-height: 160px;
   resize: vertical;
 }
-
+.honeypot{
+  position: absolute;
+  left: -9999px;
+} 
 .form-status {
   margin-top: 16px;
   font-weight: 700;
