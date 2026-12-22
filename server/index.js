@@ -35,8 +35,8 @@ app.post('/contact', (req, res) => {
     });
   }
 
-  sendToSupport({ name, email, message });
-  res.json({ ok: true });
+  // sendToSupport({ name, email, message });
+  // res.json({ ok: true });
 });
 
 app.listen(PORT, () => {
