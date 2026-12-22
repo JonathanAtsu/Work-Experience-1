@@ -668,8 +668,8 @@ img {
 }
 .honeypot{
   position: absolute;
-  left: -9999px;
-} 
+   left: -9999px; 
+}  
 .form-status {
   margin-top: 16px;
   font-weight: 700;
